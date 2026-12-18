@@ -4,45 +4,19 @@ function About() {
   return (
     <section id="about" className="main-container">
       <div className="section-content">
-
         <div className="section-heading">
-          <span className="section-label">À PROPOS DE MOI</span>
-
+          <span className="section-label">À PROPOS</span>
           <h2>
-            Une expérience en finance et gestion d'entreprise au service du
-            <span> développement logiciel</span>
+            La technologie prend tout son sens lorsqu’elle répond à un <span>besoin concret.</span>
           </h2>
         </div>
-
         <div className="about-text">
-          <p>
-            <strong>
-              Je suis Danielle Masso, développeuse full stack avec un parcours
-              en finance-comptabilité et gestion des entreprises.
-            </strong>
-          </p>
-
-          <p>
-            J’ai travaillé au cœur des opérations financières, là où les
-            entreprises font face à des problèmes concrets : organisation,
-            suivi des activités, gestion manuelle et manque d’outils adaptés.
-          </p>
-
-          <p>
-            C’est cette réalité qui m’a poussée vers le développement web.
-            Aujourd’hui, je conçois des applications qui transforment ces
-            contraintes en solutions digitales : automatisation, gestion
-            intelligente et amélioration de l’expérience utilisateur.
-          </p>
-
-          <p>
-            Mon objectif est simple :{" "}
-            <strong>
-              créer des outils utiles, structurés et pensés pour durer.
-            </strong>
-          </p>
+          <p><strong>Je suis Danielle Masso, développeuse Full Stack avec une expérience en finance-comptabilité et en gestion d’entreprise.</strong></p>
+          <p>Avant de me consacrer au développement logiciel, j’ai travaillé au plus près des opérations et des réalités quotidiennes des organisations : suivi financier, organisation, gestion des activités et besoin d’informations fiables pour prendre des décisions.</p>
+          <p>Ce parcours influence aujourd’hui ma façon de concevoir des produits numériques. Je ne me limite pas à créer des interfaces : je cherche d’abord à comprendre le problème, à structurer le besoin, puis à développer une solution claire, pratique et adaptée à ses utilisateurs.</p>
+          <p>J’interviens sur le développement front-end et back-end, la création d’API, l’intégration de bases de données et le déploiement d’applications web. J’accorde une attention particulière à la simplicité d’utilisation, à la cohérence fonctionnelle et à la fiabilité.</p>
+          <p><strong>Mon fil conducteur : associer compréhension métier et compétences techniques pour transformer des processus compliqués en outils numériques utiles.</strong></p>
         </div>
-
       </div>
     </section>
   );

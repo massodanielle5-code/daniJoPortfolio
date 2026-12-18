@@ -1,184 +1,58 @@
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
+.masda-site{--navy:#17243a;--ivory:#f6f1e8;--terra:#c8755b;--sage:#a8b5a0;color:var(--navy);background:var(--ivory);overflow:hidden}.masda-header{height:88px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(246,241,232,.94);backdrop-filter:blur(14px);z-index:20}.masda-wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Playfair Display',serif;font-size:24px;font-weight:700;letter-spacing:.08em;line-height:.9}.masda-wordmark>span:last-child{display:flex;flex-direction:column}.masda-wordmark small{font:600 8px 'DM Sans',sans-serif;letter-spacing:.28em;margin-top:8px}.masda-mark{width:42px;height:42px;display:grid;place-items:center;background:var(--navy);color:var(--ivory);font:700 27px 'Playfair Display',serif;position:relative}.masda-mark span{position:absolute;color:var(--terra);font:700 19px 'DM Sans';right:-3px;top:-5px}.masda-nav{display:flex;align-items:center;gap:29px}.masda-nav a,.masda-footer a{font-size:12px;text-decoration:none;font-weight:600}.masda-nav a:hover,.masda-text-link:hover{color:var(--terra)}.masda-nav-portfolio{border-bottom:1px solid var(--terra);padding-bottom:5px}.masda-nav .masda-nav-cta{background:var(--navy);color:var(--ivory);padding:13px 18px}.masda-menu-toggle{display:none}.masda-hero{min-height:630px;padding:90px 10% 80px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:5%;position:relative}.masda-eyebrow{font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--terra);margin:0 0 24px}.masda-eyebrow span{display:inline-block;width:24px;height:1px;background:var(--terra);vertical-align:middle;margin-right:9px}.masda-hero h1,.masda-section h2,.featured-intro h2,.masda-process h2,.masda-about h2,.masda-quote h2{font:500 clamp(44px,5.6vw,76px)/1.06 'Playfair Display',serif;letter-spacing:-.04em;margin:0}.masda-site em{color:var(--terra);font-weight:500}.masda-hero-lead{font-size:16px;line-height:1.8;color:#65645f;max-width:470px;margin:26px 0 30px}.masda-actions{display:flex;align-items:center;gap:27px;flex-wrap:wrap}.masda-button{display:inline-flex;align-items:center;justify-content:space-between;gap:25px;padding:16px 20px;text-decoration:none;border:0;font-size:12px;font-weight:700;cursor:pointer;transition:.2s}.masda-button span{font-size:17px}.masda-button.dark{background:var(--navy);color:var(--ivory)}.masda-button.light{background:var(--ivory);color:var(--navy)}.masda-button:hover{transform:translateY(-3px)}.masda-text-link{font-size:12px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--terra);padding-bottom:5px}.masda-hero-note{margin-top:62px;color:#77766f;font-size:11px;letter-spacing:.04em}.masda-hero-note b{color:var(--navy)}.masda-hero-art{height:430px;position:relative;background:#e9e0d2;overflow:hidden;display:grid;place-items:center}.art-orbit{position:absolute;border:1px solid rgba(23,36,58,.2);border-radius:50%;width:390px;height:390px}.orbit-two{width:490px;height:490px;border-color:rgba(200,117,91,.4)}.art-sun{position:absolute;width:220px;height:220px;border-radius:50%;background:var(--terra);right:13%;top:9%;opacity:.9}.art-card{width:245px;height:300px;background:var(--navy);color:var(--ivory);z-index:2;box-shadow:20px 25px 45px #17243a33;display:flex;flex-direction:column;justify-content:center;align-items:center;transform:rotate(-8deg);position:relative}.art-card span{font:600 48px 'Playfair Display';letter-spacing:.12em}.art-card small{font-size:9px;letter-spacing:.35em;margin-top:8px}.art-card i{position:absolute;color:var(--sage);font-size:60px;right:17px;bottom:9px;font-style:normal}.art-caption{position:absolute;bottom:20px;left:24px;font-size:9px;letter-spacing:.2em}.masda-trustline{background:var(--navy);color:var(--ivory);padding:23px 8%;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:9px;letter-spacing:.18em}.masda-section{padding:110px 10%}.masda-section-head{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:55px}.masda-section-head h2,.featured-intro h2,.masda-process h2,.masda-about h2{font-size:clamp(38px,4.3vw,58px)}.masda-section-head>p{max-width:340px;color:#77766f;font-size:13px;line-height:1.8;margin:0 0 5px}.masda-services-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.masda-service-card{min-height:250px;padding:27px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}.service-number{font-size:10px;color:var(--terra);letter-spacing:.15em}.service-symbol{font-size:31px;color:var(--terra);margin:17px 0}.masda-service-card h3{font:600 20px 'Playfair Display';margin:0 0 10px}.masda-service-card p{font-size:12px;line-height:1.7;color:#77766f;max-width:280px}.masda-service-card small{font-size:9px;letter-spacing:.04em;color:var(--navy)}.masda-featured{background:var(--navy);color:var(--ivory);padding:100px 10%;display:grid;grid-template-columns:.8fr 1.2fr;gap:7%;align-items:center}.featured-intro h2{margin-bottom:22px}.featured-intro>p:not(.masda-eyebrow){color:#c4c7ca;font-size:13px;line-height:1.8;max-width:300px;margin-bottom:30px}.featured-visuals{display:grid;grid-template-columns:1fr 1fr;gap:13px}.visual{min-height:220px;position:relative;padding:18px;overflow:hidden;color:var(--navy)}.visual>span{font-size:8px;letter-spacing:.18em;position:relative;z-index:2}.visual strong{position:absolute;bottom:17px;left:18px;font:600 19px 'Playfair Display';z-index:2}.visual-label{background:#e5d6be;grid-row:span 2;min-height:455px}.juice-bottle{position:absolute;width:125px;height:265px;left:50%;top:48%;transform:translate(-50%,-50%);border-radius:35px 35px 27px 27px;background:linear-gradient(90deg,#d77a25,#f2b54b,#d77a25);box-shadow:inset 8px 0 12px #fff5;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#17243a}.juice-bottle:before{content:'';position:absolute;top:-25px;width:53px;height:30px;background:#17243a;border-radius:6px 6px 2px 2px}.juice-bottle b{background:#f6f1e8;padding:12px 8px;font:600 17px 'Playfair Display'}.juice-bottle small{font-size:6px;margin-top:5px}.visual-poster{background:#c8755b;color:#17243a}.poster-type{position:absolute;top:55px;left:20px;font:700 38px/.9 'Playfair Display'}.poster-type i{color:#f6f1e8}.visual-brand{background:#a8b5a0;grid-column:2}.brand-monogram{position:absolute;top:45px;left:50%;transform:translateX(-50%);font:600 90px 'Playfair Display'}.brand-monogram span{font-size:28px;color:var(--terra);vertical-align:top}.pricing-section{background:#eee7db}.price-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:55px}.price-table{border-top:1px solid var(--line)}.price-row{display:flex;justify-content:space-between;gap:20px;padding:20px 5px;border-bottom:1px solid var(--line);font-size:13px}.price-row b{font-size:12px}.price-aside{background:var(--sage);padding:35px}.price-star{font-size:34px;color:var(--terra)}.price-aside h3{font:600 26px 'Playfair Display';margin:22px 0 10px}.price-aside p,.price-aside small{font-size:12px;line-height:1.8;color:#4f594e}.price-aside .masda-button{margin:12px 0 20px}.price-aside small{display:block;font-size:10px}.masda-process{padding:100px 10%;background:#f6f1e8}.masda-process h2{margin-bottom:55px}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.process-grid article{border-top:1px solid var(--terra);padding-top:18px}.process-grid b{font-size:11px;color:var(--terra)}.process-grid h3{font:600 19px 'Playfair Display';margin:18px 0 8px}.process-grid p{font-size:12px;color:#77766f;line-height:1.8}.masda-about{padding:100px 14%;display:grid;grid-template-columns:170px 1fr;gap:60px;align-items:center;background:#e9e0d2}.about-stamp{width:145px;height:145px;border:1px solid var(--terra);border-radius:50%;display:grid;place-content:center;text-align:center;font:600 65px 'Playfair Display';color:var(--navy)}.about-stamp small{font:700 9px 'DM Sans';letter-spacing:.25em}.masda-about h2{margin-bottom:20px}.masda-about>div:last-child>p:not(.masda-eyebrow){font-size:13px;line-height:1.9;color:#69675f;max-width:650px;margin-bottom:24px}.masda-quote{padding:100px 10%;background:var(--terra);display:grid;grid-template-columns:1fr .8fr;gap:9%;color:var(--navy)}.masda-quote .masda-eyebrow{color:#f6f1e8}.masda-quote h2{font-size:clamp(40px,4.5vw,60px)}.masda-quote h2 em{color:#f6f1e8}.masda-quote>div>p:not(.masda-eyebrow){font-size:13px;line-height:1.8;max-width:440px;margin:25px 0}.quote-form{background:#f6f1e8;padding:30px;display:flex;flex-direction:column;gap:18px}.quote-form label{font-size:11px;font-weight:700;display:flex;flex-direction:column;gap:9px}.quote-form select,.quote-form textarea{width:100%;border:1px solid var(--line);background:transparent;padding:13px;color:var(--navy);outline-color:var(--terra);font-size:12px}.quote-form textarea{resize:vertical}.quote-form small{font-size:9px;color:#77766f;line-height:1.6}.masda-footer{background:var(--navy);color:var(--ivory);padding:45px 10%;display:grid;grid-template-columns:1fr 1fr auto;gap:18px;align-items:center}.footer-wordmark{font-size:19px}.footer-wordmark .masda-mark{background:var(--ivory);color:var(--navy)}.masda-footer p{font-size:11px;color:#c4c7ca}.masda-footer>div{display:flex;gap:20px}.masda-footer>small{grid-column:1/-1;color:#9da4ad;font-size:9px;border-top:1px solid #ffffff25;padding-top:18px}.legacy-return+*{scroll-margin-top:34px}
+@media(max-width:900px){.masda-header{padding:0 5%}.masda-nav{gap:15px}.masda-nav a{font-size:11px}.masda-hero{padding:75px 7%;gap:3%}.masda-section,.masda-featured,.masda-process,.masda-quote{padding:80px 7%}.masda-about{padding:80px 8%}.masda-featured{grid-template-columns:1fr;gap:45px}.featured-visuals{max-width:700px;width:100%;margin:auto}.masda-footer{padding:40px 7%}}
+@media(max-width:650px){.masda-header{height:75px}.masda-wordmark{font-size:20px}.masda-mark{width:37px;height:37px}.masda-menu-toggle{display:block;border:0;background:transparent;color:var(--navy);font-size:25px}.masda-nav{display:none;position:absolute;top:75px;left:0;right:0;background:var(--ivory);padding:22px 7% 28px;box-shadow:0 12px 20px #17243a18;align-items:stretch;flex-direction:column;gap:20px}.masda-nav.is-open{display:flex}.masda-nav .masda-nav-cta{text-align:center}.masda-hero{grid-template-columns:1fr;padding:65px 7% 55px;gap:45px}.masda-hero h1{font-size:52px}.masda-hero-art{height:340px}.art-card{width:205px;height:250px}.art-card span{font-size:39px}.masda-trustline{padding:20px 7%;justify-content:flex-start;gap:13px 25px}.masda-trustline span{font-size:8px}.masda-section,.masda-featured,.masda-process,.masda-quote{padding:70px 7%}.masda-section-head{display:block;margin-bottom:35px}.masda-section-head>p{margin-top:20px}.masda-services-grid{grid-template-columns:1fr 1fr}.masda-service-card{padding:20px 16px;min-height:250px}.masda-service-card h3{font-size:17px}.masda-service-card p{font-size:11px}.masda-service-card small{font-size:8px}.featured-visuals{gap:9px}.visual{min-height:190px;padding:13px}.visual-label{min-height:390px}.juice-bottle{transform:translate(-50%,-50%) scale(.82)}.visual strong{left:13px;font-size:16px}.poster-type{font-size:31px}.price-layout{grid-template-columns:1fr;gap:25px}.price-row{font-size:12px}.price-row b{font-size:11px;text-align:right}.price-aside{padding:27px}.process-grid{grid-template-columns:1fr 1fr;gap:25px}.masda-about{grid-template-columns:1fr;gap:30px;padding:70px 7%}.about-stamp{width:105px;height:105px;font-size:48px}.masda-quote{grid-template-columns:1fr;gap:35px}.quote-form{padding:23px}.masda-footer{grid-template-columns:1fr;gap:14px;padding:35px 7%}.masda-footer>small{grid-column:auto}.masda-footer>div{flex-wrap:wrap}.legacy-return{padding:0 4%;font-size:8px}.legacy-return span{display:none}}
+@media(max-width:390px){.masda-services-grid{grid-template-columns:1fr}.masda-service-card{min-height:auto}.process-grid{grid-template-columns:1fr}.masda-hero h1{font-size:45px}.masda-actions{gap:18px}}
 
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-}
+/* Sélection de réalisations dépliable sur la page d'accueil */
+.showcase-toggle{font-family:inherit;min-width:205px;text-align:left}
+.showcase-toggle:focus-visible{outline:3px solid var(--sage);outline-offset:4px}
+.selected-works{grid-column:1/-1;margin-top:42px;padding-top:38px;border-top:1px solid #ffffff35;animation:worksReveal .35s ease both}
+.selected-works-heading{max-width:700px;margin-bottom:25px}
+.selected-works-heading .masda-eyebrow{margin-bottom:13px}
+.selected-works-heading h3{font:500 clamp(25px,3vw,38px)/1.2 'Playfair Display',serif;margin:0;color:var(--ivory)}
+.selected-works-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.work-sample{min-height:290px;padding:15px;position:relative;overflow:hidden;color:var(--navy);display:flex;flex-direction:column;justify-content:space-between}
+.work-sample>span{font-size:8px;letter-spacing:.13em;position:relative;z-index:2}
+.work-sample h4{font:600 16px 'Playfair Display';margin:18px 0 0;position:relative;z-index:2}
+.work-juice{background:#e6d8c2}.work-juice-label{align-self:center;width:72%;height:170px;background:#f6f1e8;border-radius:5px;box-shadow:0 15px 30px #17243a25;display:flex;flex-direction:column;justify-content:center;align-items:center;transform:rotate(-4deg);margin:10px 0}.work-juice-label small,.work-juice-label i{font:700 7px 'DM Sans';letter-spacing:.15em}.work-juice-label b{font:600 28px/.95 'Playfair Display';text-align:center;margin:12px 0;color:#c87536}.work-juice-label i{font-style:normal}
+.work-flyer{background:#c8755b}.work-flyer-art{background:#17243a;color:#f6f1e8;padding:18px 13px;min-height:170px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 15px 30px #17243a30;transform:rotate(2deg);margin:8px 0}.work-flyer-art small,.work-flyer-art i{font-size:7px;letter-spacing:.12em}.work-flyer-art b{font:700 24px/.95 'Playfair Display';margin:10px 0}.work-flyer-art em{color:#c8755b}.work-flyer-art i{font-style:normal}
+.work-wellness{background:#a8b5a0}.work-wellness-art{background:#f6f1e8;min-height:170px;padding:17px 13px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 15px 30px #17243a20;margin:8px 0;transform:rotate(-2deg)}.work-wellness-art small,.work-wellness-art i{font-size:7px;letter-spacing:.1em}.work-wellness-art b{font:600 20px/.98 'Playfair Display';margin:12px 0}.work-wellness-art em{color:#c8755b}.work-wellness-art i{font-style:normal}
+.work-branding{background:#e9e0d2}.work-brand-art{height:170px;background:#17243a;color:#f6f1e8;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 15px 30px #17243a25;margin:8px 0}.work-brand-art b{font:500 28px/.9 'Playfair Display';text-align:center}.work-brand-art em{color:#c8755b}.work-brand-art small{font-size:7px;letter-spacing:.18em;margin-top:12px}
+.selected-works-note{font-size:10px;line-height:1.7;color:#c4c7ca;margin:17px 0 0}
+.studio-approach{font-size:12px;line-height:1.8;color:#69675f;max-width:650px;margin:0}
+@keyframes worksReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.selected-works-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.selected-works{margin-top:30px;padding-top:28px}.selected-works-grid{grid-template-columns:1fr 1fr;gap:9px}.work-sample{min-height:245px;padding:11px}.work-sample h4{font-size:14px}.work-juice-label,.work-flyer-art,.work-wellness-art,.work-brand-art{min-height:145px}.work-juice-label b{font-size:23px}.work-flyer-art b{font-size:20px}.work-wellness-art b{font-size:17px}.work-brand-art b{font-size:24px}}
 
-.hero {
-  position: relative;
-
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
-
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
-  }
-
-  .framework,
-  .vite {
-    position: absolute;
-  }
-
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
-
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
-  }
-}
-
-#center {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
-}
-
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
-}
-
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-}
-
-#next-steps ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
-  }
-
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
-}
-
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
-}
-
-.ticks {
-  position: relative;
-  width: 100%;
-
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
-  }
-
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
-  }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
-  }
-}
+/* Galerie carrousel des réalisations Masda */
+.masda-featured{grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);gap:5%;align-items:center}
+.featured-intro h2{font-size:clamp(38px,4.2vw,58px);margin-bottom:20px}
+.featured-intro .showcase-toggle{margin:8px 0 25px;min-width:230px}
+.showcase-counts{display:flex;flex-direction:column;gap:11px;margin-top:8px;color:#c4c7ca;font-size:10px;letter-spacing:.04em}
+.showcase-counts span{display:flex;align-items:center;gap:12px}
+.showcase-counts b{color:var(--terra);font-size:10px;letter-spacing:.12em}
+.masda-showcase{min-width:0;background:#f6f1e8;color:#17243a;border-radius:4px;padding:17px;box-shadow:0 18px 55px #080f1c35}
+.showcase-topline{display:flex;justify-content:space-between;align-items:center;font-size:8px;letter-spacing:.18em;font-weight:700;color:#7a746a;margin:0 2px 13px}
+.showcase-tabs{display:flex;gap:7px;overflow-x:auto;padding:0 0 13px;scrollbar-width:thin}
+.showcase-tabs button{border:1px solid #e5dacc;background:#eee6da;color:#17243a;border-radius:30px;padding:9px 12px;white-space:nowrap;font:600 9px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.showcase-tabs button:hover,.showcase-tabs button.is-active{background:#17243a;color:#f6f1e8;border-color:#17243a}
+.showcase-gallery{height:clamp(270px,31vw,420px);display:grid;grid-template-columns:1.12fr .88fr;grid-template-rows:1fr 1fr;gap:9px;animation:worksReveal .3s ease both}
+.showcase-image{margin:0;position:relative;min-width:0;min-height:0;overflow:hidden;background:#e8dfd2}
+.showcase-image-1{grid-row:1 / 3}
+.showcase-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.showcase-image:hover img{transform:scale(1.045)}
+.showcase-image-1 figcaption{position:absolute;left:13px;right:13px;bottom:13px;padding:12px 14px;background:#17243ae8;color:#f6f1e8;font:500 13px 'Playfair Display',serif}
+.showcase-controls{display:flex;align-items:center;justify-content:space-between;padding:13px 2px 1px}
+.showcase-controls>div{display:flex;gap:7px}
+.showcase-controls>div button{width:34px;height:34px;border-radius:50%;border:1px solid #d9cbbb;background:transparent;color:#17243a;font-size:17px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.showcase-controls>div button:hover{background:#17243a;color:#f6f1e8;border-color:#17243a}
+.showcase-dots{display:flex;gap:7px;align-items:center}
+.showcase-dots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#d8c8b6;cursor:pointer}
+.showcase-dots button[aria-current="true"]{background:#c8755b;transform:scale(1.35)}
+.selected-works{background:#1d2d46;padding:25px;margin-top:25px;border:1px solid #ffffff22}
+.selected-works .selected-works-heading{margin-bottom:10px}
+.selected-works .selected-works-heading h3{font-size:clamp(22px,2.5vw,30px)}
+.selected-works .selected-works-note{max-width:760px}
+@media(max-width:900px){.masda-featured{grid-template-columns:1fr;gap:35px}.featured-intro>p:not(.masda-eyebrow){max-width:540px}.showcase-counts{display:grid;grid-template-columns:repeat(3,1fr)}.masda-showcase{width:100%}.showcase-gallery{height:clamp(300px,48vw,430px)}}
+@media(max-width:520px){.masda-showcase{padding:11px}.showcase-tabs button{font-size:8px;padding:8px 10px}.showcase-gallery{height:330px;grid-template-columns:1fr 1fr;grid-template-rows:1.2fr .8fr}.showcase-image-1{grid-column:1 / 3;grid-row:1}.showcase-image-1 figcaption{font-size:11px;padding:9px 11px}.showcase-counts{grid-template-columns:1fr;gap:8px}.showcase-controls>div button{width:31px;height:31px}}
+.showcase-disclaimer{font-size:8px;line-height:1.5;color:#8b8176;margin:10px 2px 0}

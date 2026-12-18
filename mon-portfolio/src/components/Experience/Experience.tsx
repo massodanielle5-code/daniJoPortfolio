@@ -13,10 +13,10 @@ const experiences: Experience[] = [
     title: "Développeuse Full Stack — Freelance",
 
     responsibilities: [
-      "Développement d'applications web accessibles, inclusives et responsives ainsi que de tableaux de bord.",
-      "Création d'API et déploiement.",
-      "Attribution de noms de domaine et configuration HTTPS.",
-      "Hébergement et gestion de bases de données.",
+      "Conception et développement d’applications web responsives et de tableaux de bord adaptés aux besoins des utilisateurs.",
+      "Développement d’API et intégration des services nécessaires au fonctionnement des applications.",
+      "Configuration de domaines, déploiement et mise en place du protocole HTTPS.",
+      "Mise en place de l’hébergement et connexion aux bases de données.",
     ],
   },
 
@@ -26,7 +26,7 @@ const experiences: Experience[] = [
     title: "Contrôleur financier — APPTA",
 
     responsibilities: [
-      "Élaboration et mise en oeuvre des systèmes financiers, planification financière, formation et gestion du personnel.",
+      "Participation à la structuration des procédures financières, à la planification, au suivi des activités et à la coordination du personnel.",
     ],
   },
 
@@ -36,7 +36,7 @@ const experiences: Experience[] = [
     title: "Collaboratrice Comptable — Cabinet Simon POOCH",
 
     responsibilities: [
-      "Saisie comptable, gestion des stocks et contrôle de caisse.",
+      "Saisie et suivi comptables, gestion des stocks et contrôle des opérations de caisse.",
     ],
   },
 ];

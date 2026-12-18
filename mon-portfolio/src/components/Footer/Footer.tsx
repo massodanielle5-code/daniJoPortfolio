@@ -76,7 +76,7 @@ function Footer () {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/masso-danielle-8abbb6346"
+              href="https://www.linkedin.com/in/danielle-masso-8abbb6346"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn de Danielle Masso"

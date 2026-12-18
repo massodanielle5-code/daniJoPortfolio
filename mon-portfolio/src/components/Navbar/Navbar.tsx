@@ -1,6 +1,5 @@
 import "./Navbar.css";
 import { useEffect, useRef, useState } from "react";
-import logo from "../../assets/images/logo.jpeg";
 
 function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -26,10 +25,9 @@ function Navbar() {
 
   return (
     <nav ref={navbarRef} className="navbar">
-      <div className="navbar-brand">
-        <img src={logo} alt="Logo Danielle Masso" className="logo" />
-        <span className="brand-name">Masso Danielle</span>
-      </div>
+      <a className="navbar-brand" href="/" aria-label="Retour à Masda Creative Studio" style={{ textDecoration: "none" }}>
+        <span className="brand-name">MASDA <small style={{ display: "block", fontSize: "9px", letterSpacing: "2px" }}>CREATIVE STUDIO</small></span>
+      </a>
 
       <button
         className="menu-toggle"
@@ -42,6 +40,7 @@ function Navbar() {
       </button>
       {isMenuOpen && (
         <div className={`mobile-menu ${isMenuOpen ? "open" : ""}`}>
+          <a href="/" onClick={closeMenu}>Accueil studio</a>
           <a href="#about" onClick={closeMenu}>
             À propos
           </a>
@@ -73,6 +72,7 @@ function Navbar() {
       )}
 
       <div className="navbar-links">
+        <a href="/">Accueil studio</a>
         <a href="#about">À propos</a>
         <a href="#experience">Expérience</a>
         <a href="#projects">Mes projets</a>

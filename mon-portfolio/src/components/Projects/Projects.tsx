@@ -224,7 +224,7 @@ const projects: Project[] = [
     },
 
     applicationUrl:
-      "https://massodanielle-portfolio.netlify.app",
+      "https://massodanielle-fintech.dev",
 
     githubUrl:
       "https://github.com/massodanielle5-code/daniJoPortfolio",
@@ -288,17 +288,13 @@ const projects: Project[] = [
 
     stack: [
       "Odoo 19 Community",
-      "Python",
-      "JavaScript",
-      "XML",
-      "OWL",
-      "Odoo ORM",
       "PostgreSQL 18",
       "Achats",
       "Ventes",
       "Inventaire",
       "Facturation",
       "Comptabilité",
+      "Dashboard",
     ],
 
     deployment:

@@ -1,0 +1,16 @@
+/* Styles communs à l'espace portfolio technique */
+.site-content{--portfolio-bg:#101b2b;--portfolio-panel:#142238;--portfolio-text:#f6f1e8;--portfolio-muted:#c4cbd4;--portfolio-accent:#d18a70;background:var(--portfolio-bg);color:var(--portfolio-text);overflow:hidden}
+.legacy-return{position:relative;z-index:101;min-height:34px;padding:7px max(5%,calc((100vw - 1280px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;background:#c8755b;color:#17243a;font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.legacy-return a{color:#17243a;text-decoration:none;transition:opacity .2s ease}.legacy-return a:hover{opacity:.65}
+.site-content .main-container:nth-of-type(even){background:#142238}
+.site-content .main-container:nth-of-type(odd){background:#101b2b}
+.site-content .section-heading{max-width:900px;margin:0 auto 48px}
+.site-content .section-content{width:min(1120px,100%);margin:0 auto}
+.site-content .section-heading h2{max-width:900px}
+.site-content .section-heading h2 span{color:#d18a70}
+.site-content .section-label{color:#d18a70}
+.site-content p{ text-align:left }
+.site-content a{transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease}
+.site-content a:focus-visible,.site-content button:focus-visible{outline:2px solid #d18a70;outline-offset:4px}
+.site-content section[id]{scroll-margin-top:120px}
+@media(max-width:700px){.legacy-return{font-size:8px;letter-spacing:.08em}.legacy-return span{display:none}.site-content .section-heading{margin-bottom:30px}}

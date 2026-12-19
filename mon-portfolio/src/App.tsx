@@ -299,7 +299,7 @@ function StudioHome() {
         <section className="masda-hero" id="accueil">
           <div className="masda-hero-copy">
             <p className="masda-eyebrow">
-              <span></span> STUDIO CRÉATIF INDÉPENDANT · INTERNATIONAL
+              <span></span> STUDIO CRÉATIF INDÉPENDANT 
             </p>
             <h1>
               Votre idée mérite
@@ -319,8 +319,8 @@ function StudioHome() {
               </a>
             </div>
             <div className="masda-hero-note">
-              <b>Design réfléchi.</b> Créativité utile. Solutions adaptées à
-              votre marque.
+              <b>Design réfléchi. Créativité utile. Solutions adaptées à
+              votre marque.</b>
             </div>
           </div>
           <div className="masda-hero-art">

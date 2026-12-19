@@ -230,9 +230,100 @@ const projects: Project[] = [
       "https://github.com/massodanielle5-code/daniJoPortfolio",
   },
 
+  /* ==================================================
+     PROJET 03 — MASDA CREATIVE STUDIO
+  ================================================== */
+
+  {
+    number: "04",
+
+    category: "PLATEFORME WEB & STUDIO CRÉATIF DIGITAL",
+
+    title: "Masda Creative Studio — Studio de création digitale",
+
+    description:
+      "Conception et développement d'une plateforme digitale dédiée à un studio créatif freelance. Le projet associe identité visuelle, présentation de services, valorisation des réalisations et parcours de demande de devis dans une expérience web moderne et responsive.",
+
+    problem: {
+      title: "Donner une présence digitale structurée à une activité créative",
+
+      paragraphs: [
+        "Les petites entreprises, entrepreneurs et professionnels ont besoin de supports visuels de qualité pour présenter leurs activités, valoriser leurs produits et renforcer leur image de marque.",
+
+        "L'enjeu était de concevoir une plateforme capable de présenter plusieurs prestations créatives au sein d'un même espace, tout en facilitant la découverte des réalisations et les demandes de prestations.",
+      ],
+    },
+
+    solution: {
+      title: "Une plateforme dédiée à la création et à la visibilité des entreprises",
+
+      description:
+        "Conception et développement de Masda Creative Studio, une plateforme web qui centralise la présentation des services, les réalisations et les demandes de devis. L'interface met l'accent sur l'identité visuelle, la simplicité de navigation et la valorisation des créations.",
+    },
+
+    features: [
+      "Présentation des services de création graphique",
+      "Conception de flyers, étiquettes et supports publicitaires",
+      "Création de logos et d'identités visuelles",
+      "Conception de supports professionnels : cartes de visite, cachets et documents",
+      "Présentation de réalisations graphiques et digitales",
+      "Présentation des prestations de conception web",
+      "Parcours de demande de devis instantané",
+      "Mise en valeur du portfolio à travers une galerie de réalisations",
+      "Accès direct aux moyens de contact",
+    ],
+
+    userExperience: [
+      "Interface moderne et responsive",
+      "Navigation fluide entre les différentes sections",
+      "Présentation visuelle des prestations",
+      "Mise en valeur des réalisations",
+      "Parcours utilisateur orienté vers la demande de devis",
+      "Animations et interactions visuelles",
+      "Adaptation aux écrans desktop, tablette et mobile",
+    ],
+
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Responsive Design",
+    ],
+
+    deployment:
+      "Plateforme déployée sur Netlify, avec intégration continue depuis GitHub et publication automatique des mises à jour de la branche principale.",
+
+    security: [
+      'Utilisation de liens externes avec rel="noopener noreferrer"',
+      "Navigation accessible",
+      "Utilisation de composants et d'éléments HTML adaptés à leur fonction",
+      "Prise en compte des préférences de réduction des animations",
+    ],
+
+    impact: {
+      title:
+        "Une plateforme qui transforme une activité créative en présence digitale professionnelle.",
+
+      paragraphs: [
+        "Ce projet illustre ma capacité à concevoir une solution digitale qui répond à des besoins concrets : présenter une offre, valoriser des réalisations et faciliter la prise de contact avec les clients.",
+
+        "Il associe développement front-end, conception d'interfaces, réflexion sur l'expérience utilisateur et compréhension des enjeux de communication des petites entreprises.",
+
+        "Masda Creative Studio représente également une mise en pratique de ma démarche entrepreneuriale : proposer des solutions créatives et digitales adaptées aux besoins des professionnels.",
+      ],
+    },
+
+    applicationUrl: "https://massodanielle-fintech.dev",
+
+    githubUrl:
+      "https://github.com/massodanielle5-code/daniJoPortfolio",
+  },
 
   /* ==================================================
-     PROJET 03 — ODOO
+     PROJET 04 — ODOO
   ================================================== */
 
   {
@@ -245,8 +336,6 @@ const projects: Project[] = [
 
     description:
       "Projet de mise en place et de paramétrage d'un environnement Odoo pour centraliser les achats, les ventes, les stocks, la facturation et les paiements d'une activité commerciale.",
-
-    status: "EN COURS DE DÉVELOPPEMENT",
 
     problem: {
       title: "Des processus commerciaux à centraliser",
@@ -298,7 +387,7 @@ const projects: Project[] = [
     ],
 
     deployment:
-      "Projet actuellement en cours de développement, de configuration et de paramétrage dans un environnement Odoo 19 Community avec PostgreSQL 18.",
+  "Environnement Odoo 19 Community installé et configuré avec PostgreSQL 18. Paramétrage des modules commerciaux et comptables pour assurer le suivi des achats, des ventes, des stocks, de la facturation et des règlements.",
 
     security: [
       "Gestion de plusieurs utilisateurs",
@@ -321,7 +410,7 @@ const projects: Project[] = [
 
         "Il complète mon profil de développeuse en valorisant également mon expérience en finance, comptabilité et gestion des entreprises.",
 
-        "Le projet est actuellement en cours de développement et sera progressivement enrichi avec les configurations et personnalisations nécessaires.",
+       "Ce projet a permis de mettre en pratique la configuration d'un ERP, la structuration des processus métier et l'intégration des opérations commerciales et comptables dans un environnement de gestion centralisé.",
       ],
     },
   },

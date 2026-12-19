@@ -1,15 +1,48 @@
 import "./Hero.css";
 
+const technologies = ["HTML5", "CSS3", "JS", "React", "TS", "Node", "SQL"];
+const financeElements = ["↗", "₣", "₿", "％"];
+
 function Hero() {
   return (
     <section className="hero" aria-labelledby="portfolio-title">
-      <div className="hero-background-shape" aria-hidden="true">
-        <div className="hero-orbit hero-orbit-one" />
-        <div className="hero-orbit hero-orbit-two" />
-        <div className="hero-monogram">
-          M<span>+</span>
+      <div className="hero-visual" aria-label="Univers Masso Danielle Fintech">
+        <div className="hero-visual-glow" aria-hidden="true" />
+
+        <img
+          className="hero-animation"
+          src="/portfolio-showcase/masda-fintech-hero.gif"
+          alt="Animation du logo Masso Danielle Fintech avec un ordinateur et un univers numérique."
+          width="960"
+          height="316"
+          fetchPriority="high"
+        />
+
+        <div className="hero-tech-orbit" aria-hidden="true">
+          {technologies.map((technology, index) => (
+            <span
+              className={`hero-tech-chip hero-tech-chip-${index + 1}`}
+              key={technology}
+            >
+              {technology}
+            </span>
+          ))}
         </div>
-        <p>DESIGN · TECHNOLOGY · BUSINESS</p>
+
+        <div className="hero-finance-orbit" aria-hidden="true">
+          {financeElements.map((element, index) => (
+            <span
+              className={`hero-finance-chip hero-finance-chip-${index + 1}`}
+              key={element}
+            >
+              {element}
+            </span>
+          ))}
+        </div>
+
+        <p className="hero-visual-caption">
+          FINANCE <i /> TECHNOLOGY <i /> DIGITAL SOLUTIONS
+        </p>
       </div>
 
       <div className="hero-overlay">
@@ -39,6 +72,7 @@ function Hero() {
               Discuter d'un projet
             </a>
           </div>
+
           <div className="hero-skills-line">
             <span>React & TypeScript</span>
             <i />

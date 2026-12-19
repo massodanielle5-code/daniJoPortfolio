@@ -40,9 +40,7 @@ type Project = {
   githubUrl?: string;
 };
 
-
 const projects: Project[] = [
-
   /* ==================================================
      PROJET 01 — APPTA
   ================================================== */
@@ -133,10 +131,8 @@ const projects: Project[] = [
 
     applicationUrl: "https://appta-center.org",
 
-    githubUrl:
-      "https://github.com/massodanielle5-code/daniJoRepository1",
+    githubUrl: "https://github.com/massodanielle5-code/daniJoRepository1",
   },
-
 
   /* ==================================================
      PROJET 02 — PORTFOLIO
@@ -223,11 +219,9 @@ const projects: Project[] = [
       ],
     },
 
-    applicationUrl:
-      "https://massodanielle-fintech.dev",
+    applicationUrl: "https://massodanielle-fintech.dev",
 
-    githubUrl:
-      "https://github.com/massodanielle5-code/daniJoPortfolio",
+    githubUrl: "https://github.com/massodanielle5-code/daniJoPortfolio",
   },
 
   /* ==================================================
@@ -255,7 +249,8 @@ const projects: Project[] = [
     },
 
     solution: {
-      title: "Une plateforme dédiée à la création et à la visibilité des entreprises",
+      title:
+        "Une plateforme dédiée à la création et à la visibilité des entreprises",
 
       description:
         "Conception et développement de Masda Creative Studio, une plateforme web qui centralise la présentation des services, les réalisations et les demandes de devis. L'interface met l'accent sur l'identité visuelle, la simplicité de navigation et la valorisation des créations.",
@@ -316,10 +311,14 @@ const projects: Project[] = [
       ],
     },
 
+    demo: {
+      title: "Découvrez Masda Creative Studio en fonctionnement.",
+      video: "/portfolio-showcase/masda-creative-studio-demo.mp4",
+    },
+
     applicationUrl: "https://massodanielle-fintech.dev",
 
-    githubUrl:
-      "https://github.com/massodanielle5-code/daniJoPortfolio",
+    githubUrl: "https://github.com/massodanielle5-code/daniJoPortfolio",
   },
 
   /* ==================================================
@@ -387,7 +386,7 @@ const projects: Project[] = [
     ],
 
     deployment:
-  "Environnement Odoo 19 Community installé et configuré avec PostgreSQL 18. Paramétrage des modules commerciaux et comptables pour assurer le suivi des achats, des ventes, des stocks, de la facturation et des règlements.",
+      "Environnement Odoo 19 Community installé et configuré avec PostgreSQL 18. Paramétrage des modules commerciaux et comptables pour assurer le suivi des achats, des ventes, des stocks, de la facturation et des règlements.",
 
     security: [
       "Gestion de plusieurs utilisateurs",
@@ -402,146 +401,90 @@ const projects: Project[] = [
     ],
 
     impact: {
-      title:
-        "Un projet orienté processus métier et transformation digitale.",
+      title: "Un projet orienté processus métier et transformation digitale.",
 
       paragraphs: [
         "Ce projet permet de mettre en pratique la compréhension des processus d'entreprise et leur traduction dans un système ERP intégré.",
 
         "Il complète mon profil de développeuse en valorisant également mon expérience en finance, comptabilité et gestion des entreprises.",
 
-       "Ce projet a permis de mettre en pratique la configuration d'un ERP, la structuration des processus métier et l'intégration des opérations commerciales et comptables dans un environnement de gestion centralisé.",
+        "Ce projet a permis de mettre en pratique la configuration d'un ERP, la structuration des processus métier et l'intégration des opérations commerciales et comptables dans un environnement de gestion centralisé.",
       ],
     },
   },
 ];
 
-
 function Projects() {
-
   const [openProject, setOpenProject] = useState<string | null>(null);
 
-
   const toggleProject = (projectNumber: string) => {
-
     setOpenProject((current) =>
-      current === projectNumber
-        ? null
-        : projectNumber,
+      current === projectNumber ? null : projectNumber,
     );
   };
 
-
   return (
-    <section
-      id="projects"
-      className="main-container projects-section"
-    >
-
+    <section id="projects" className="main-container projects-section">
       <div className="section-content">
-
         {/* ===== TITRE DE SECTION ===== */}
 
         <div className="section-heading projects-heading">
-
-          <span className="section-label">
-            MES PROJETS
-          </span>
+          <span className="section-label">MES PROJETS</span>
 
           <h2>
             Des applications conçues pour{" "}
-            <span>
-              répondre à des besoins réels.
-            </span>
+            <span>répondre à des besoins réels.</span>
           </h2>
-
         </div>
-
 
         {/* ===== PROJETS ===== */}
 
         {projects.map((project) => {
-
-          const isOpen =
-            openProject === project.number;
-
+          const isOpen = openProject === project.number;
 
           return (
-
             <article
-              className={`project-card ${
-                isOpen ? "open" : ""
-              }`}
+              className={`project-card ${isOpen ? "open" : ""}`}
               key={project.number}
             >
-
               {/* ===== EN-TÊTE CLIQUABLE ===== */}
 
               <button
                 type="button"
                 className="project-toggle"
-                onClick={() =>
-                  toggleProject(project.number)
-                }
+                onClick={() => toggleProject(project.number)}
                 aria-expanded={isOpen}
                 aria-controls={`project-content-${project.number}`}
               >
-
                 <div className="project-hero">
-
-                  <div className="project-number">
-                    {project.number}
-                  </div>
-
+                  <div className="project-number">{project.number}</div>
 
                   <div className="project-summary">
+                    <span className="project-category">{project.category}</span>
 
-                    <span className="project-category">
-                      {project.category}
-                    </span>
+                    <h3>{project.title}</h3>
 
-                    <h3>
-                      {project.title}
-                    </h3>
-
-                    <p>
-                      {project.description}
-                    </p>
+                    <p>{project.description}</p>
 
                     {project.status && (
-                      <span className="project-status">
-                        {project.status}
-                      </span>
+                      <span className="project-status">{project.status}</span>
                     )}
-
                   </div>
 
-
-                  <span className="toggle-icon">
-                    {isOpen ? "−" : "+"}
-                  </span>
-
+                  <span className="toggle-icon">{isOpen ? "−" : "+"}</span>
                 </div>
-
               </button>
-
 
               {/* ===== CONTENU DU PROJET ===== */}
 
               <div
                 id={`project-content-${project.number}`}
-                className={`project-content ${
-                  isOpen ? "visible" : ""
-                }`}
+                className={`project-content ${isOpen ? "visible" : ""}`}
               >
-
                 {/* ===== LIENS ===== */}
 
-                {(project.applicationUrl ||
-                  project.githubUrl) && (
-
+                {(project.applicationUrl || project.githubUrl) && (
                   <div className="project-links">
-
                     {project.applicationUrl && (
                       <a
                         href={project.applicationUrl}
@@ -563,266 +506,141 @@ function Projects() {
                         Voir le code GitHub
                       </a>
                     )}
-
                   </div>
                 )}
-
 
                 {/* ===== PROBLÈME / SOLUTION ===== */}
 
                 <div className="project-grid">
-
                   <div className="project-section">
+                    <span className="project-section-label">I — PROBLÈME</span>
 
-                    <span className="project-section-label">
-                      I — PROBLÈME
-                    </span>
+                    <h4>{project.problem.title}</h4>
 
-                    <h4>
-                      {project.problem.title}
-                    </h4>
-
-                    {project.problem.paragraphs.map(
-                      (paragraph) => (
-                        <p key={paragraph}>
-                          {paragraph}
-                        </p>
-                      )
-                    )}
-
+                    {project.problem.paragraphs.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
                   </div>
 
-
                   <div className="project-section">
+                    <span className="project-section-label">II — SOLUTION</span>
 
-                    <span className="project-section-label">
-                      II — SOLUTION
-                    </span>
+                    <h4>{project.solution.title}</h4>
 
-                    <h4>
-                      {project.solution.title}
-                    </h4>
-
-                    <p>
-                      {project.solution.description}
-                    </p>
-
+                    <p>{project.solution.description}</p>
                   </div>
-
                 </div>
-
 
                 {/* ===== FONCTIONNALITÉS ===== */}
 
                 <div className="project-section">
-
                   <span className="project-section-label">
                     III — FONCTIONNALITÉS
                   </span>
 
                   <div className="feature-grid">
+                    {project.features.map((feature, index) => (
+                      <div className="feature-item" key={feature}>
+                        <span>{String(index + 1).padStart(2, "0")}</span>
 
-                    {project.features.map(
-                      (feature, index) => (
-
-                        <div
-                          className="feature-item"
-                          key={feature}
-                        >
-
-                          <span>
-                            {String(index + 1).padStart(2, "0")}
-                          </span>
-
-                          <p>
-                            {feature}
-                          </p>
-
-                        </div>
-
-                      )
-                    )}
-
+                        <p>{feature}</p>
+                      </div>
+                    ))}
                   </div>
-
                 </div>
-
 
                 {/* ===== EXPÉRIENCE UTILISATEUR ===== */}
 
                 <div className="project-section">
-
                   <span className="project-section-label">
                     IV — EXPÉRIENCE UTILISATEUR
                   </span>
 
                   <div className="feature-grid">
+                    {project.userExperience.map((feature, index) => (
+                      <div className="feature-item" key={feature}>
+                        <span>{String(index + 1).padStart(2, "0")}</span>
 
-                    {project.userExperience.map(
-                      (feature, index) => (
-
-                        <div
-                          className="feature-item"
-                          key={feature}
-                        >
-
-                          <span>
-                            {String(index + 1).padStart(2, "0")}
-                          </span>
-
-                          <p>
-                            {feature}
-                          </p>
-
-                        </div>
-
-                      )
-                    )}
-
+                        <p>{feature}</p>
+                      </div>
+                    ))}
                   </div>
-
                 </div>
-
 
                 {/* ===== STACK ===== */}
 
                 <div className="project-section">
-
                   <span className="project-section-label">
                     V — STACK TECHNIQUE
                   </span>
 
                   <div className="tech-stack">
-
-                    {project.stack.map(
-                      (technology) => (
-
-                        <span key={technology}>
-                          {technology}
-                        </span>
-
-                      )
-                    )}
-
+                    {project.stack.map((technology) => (
+                      <span key={technology}>{technology}</span>
+                    ))}
                   </div>
-
                 </div>
-
 
                 {/* ===== DÉPLOIEMENT ===== */}
 
                 <div className="project-section">
-
                   <span className="project-section-label">
                     VI — DÉPLOIEMENT / ÉTAT
                   </span>
 
-                  <p>
-                    {project.deployment}
-                  </p>
-
+                  <p>{project.deployment}</p>
                 </div>
-
 
                 {/* ===== SÉCURITÉ ===== */}
 
                 <div className="project-section">
-
                   <span className="project-section-label">
                     VII — SÉCURITÉ & LOGIQUE MÉTIER
                   </span>
 
                   <ul className="project-list">
-
-                    {project.security.map(
-                      (item) => (
-
-                        <li key={item}>
-                          {item}
-                        </li>
-
-                      )
-                    )}
-
+                    {project.security.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
                   </ul>
-
                 </div>
-
 
                 {/* ===== IMPACT ===== */}
 
                 <div className="project-impact">
+                  <span className="project-section-label">VIII — IMPACT</span>
 
-                  <span className="project-section-label">
-                    VIII — IMPACT
-                  </span>
+                  <h4>{project.impact.title}</h4>
 
-                  <h4>
-                    {project.impact.title}
-                  </h4>
-
-                  {project.impact.paragraphs.map(
-                    (paragraph) => (
-
-                      <p key={paragraph}>
-                        {paragraph}
-                      </p>
-
-                    )
-                  )}
-
+                  {project.impact.paragraphs.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
                 </div>
-
 
                 {/* ===== DÉMO ===== */}
 
                 {project.demo && (
-
                   <div className="project-demo">
-
                     <div className="project-demo-heading">
+                      <span className="project-section-label">IX — DÉMO</span>
 
-                      <span className="project-section-label">
-                        IX — DÉMO
-                      </span>
-
-                      <h4>
-                        {project.demo.title}
-                      </h4>
-
+                      <h4>{project.demo.title}</h4>
                     </div>
 
-                    <video
-                      className="video-demo"
-                      controls
-                      preload="metadata"
-                    >
-
-                      <source
-                        src={project.demo.video}
-                        type="video/mp4"
-                      />
-
-                      Votre navigateur ne supporte pas
-                      la lecture de cette vidéo.
-
+                    <video className="video-demo" controls preload="metadata">
+                      <source src={project.demo.video} type="video/mp4" />
+                      Votre navigateur ne supporte pas la lecture de cette
+                      vidéo.
                     </video>
-
                   </div>
-
                 )}
-
               </div>
-
             </article>
           );
         })}
-
       </div>
-
     </section>
   );
 }
-
 
 export default Projects;

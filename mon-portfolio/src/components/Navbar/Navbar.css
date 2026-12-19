@@ -1,7 +1,185 @@
-.navbar{position:sticky;top:0;z-index:100;width:100%;min-height:82px;padding:14px max(5%,calc((100vw - 1280px)/2));display:flex;align-items:center;justify-content:space-between;gap:26px;box-sizing:border-box;background:#0d1726;border-bottom:1px solid #ffffff18;box-shadow:0 8px 24px #00000020}
-.navbar a{position:relative;z-index:1}.navbar-brand{display:flex;align-items:center;gap:12px;flex-shrink:0;text-decoration:none}.brand-name{color:#f6f1e8;font-family:'Playfair Display',serif;font-size:20px;font-weight:700;letter-spacing:.08em;line-height:1.1}.brand-name small{display:block;margin-top:6px;color:#c8755b;font:700 8px 'DM Sans',sans-serif;letter-spacing:.24em}
-.navbar-links{display:flex;align-items:center;justify-content:center;gap:clamp(12px,1.8vw,26px)}.navbar-links a{position:relative;padding:10px 0;color:#c6cbd3;text-decoration:none;font-size:11px;font-weight:600;white-space:nowrap;transition:color .2s ease}.navbar-links a::after{content:"";position:absolute;left:0;right:100%;bottom:3px;height:2px;background:#c8755b;transition:right .22s ease}.navbar-links a:hover,.navbar-links a:focus-visible{color:#fff}.navbar-links a:hover::after,.navbar-links a:focus-visible::after{right:0}
-.navbar-cta,.navbar-cta-mobile{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border:1px solid #c8755b;color:#f6f1e8;text-decoration:none;font-size:10px;font-weight:700;white-space:nowrap;transition:background .2s ease,color .2s ease,transform .2s ease}.navbar-cta:hover,.navbar-cta:focus-visible{background:#c8755b;color:#101b2b;transform:translateY(-2px)}
-.menu-toggle{display:none;width:42px;height:42px;align-items:center;justify-content:center;border:1px solid #c8755b;background:transparent;color:#f6f1e8;font-size:22px;cursor:pointer}.mobile-menu{display:none}
-@media(max-width:1100px){.navbar{padding:13px 4%;gap:16px}.navbar-links{gap:13px}.navbar-links a{font-size:10px}.navbar-cta{padding:0 11px;font-size:9px}}
-@media(max-width:850px){.navbar{min-height:72px;padding:12px 6%}.menu-toggle{display:flex}.navbar-links,.navbar>.navbar-cta{display:none}.mobile-menu{position:absolute;top:calc(100% + 1px);left:0;right:0;display:flex;flex-direction:column;gap:3px;padding:14px 6% 22px;background:#0d1726;border-bottom:1px solid #ffffff20;box-shadow:0 15px 25px #0004}.mobile-menu a{display:block;padding:12px 10px;color:#e8eaf0;text-decoration:none;font-size:13px;transition:background .2s ease,color .2s ease,padding .2s ease}.mobile-menu a:hover,.mobile-menu a:focus-visible{padding-left:16px;background:#ffffff0b;color:#d18a70}.mobile-menu .navbar-cta-mobile{margin-top:8px;border:1px solid #c8755b;color:#f6f1e8}.mobile-menu .navbar-cta-mobile:hover{background:#c8755b;color:#101b2b}}
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  min-height: 82px;
+  padding: 14px max(5%, calc((100vw - 1280px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  box-sizing: border-box;
+  background: #0d1726;
+  border-bottom: 1px solid #ffffff18;
+  box-shadow: 0 8px 24px #00000020;
+}
+.navbar a {
+  position: relative;
+  z-index: 1;
+}
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+.brand-name {
+  color: #f6f1e8;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+}
+.brand-name small {
+  display: block;
+  margin-top: 6px;
+  color: #c8755b;
+  font:
+    700 8px "DM Sans",
+    sans-serif;
+  letter-spacing: 0.24em;
+}
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 1.8vw, 26px);
+}
+.navbar-links a {
+  position: relative;
+  padding: 10px 0;
+  color: #c6cbd3;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 3px;
+  height: 2px;
+  background: #c8755b;
+  transition: right 0.22s ease;
+}
+.navbar-links a:hover,
+.navbar-links a:focus-visible {
+  color: #fff;
+}
+.navbar-links a:hover::after,
+.navbar-links a:focus-visible::after {
+  right: 0;
+}
+.navbar-cta,
+.navbar-cta-mobile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 15px;
+  border: 1px solid #c8755b;
+  color: #f6f1e8;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+.navbar-cta:hover,
+.navbar-cta:focus-visible {
+  background: #c8755b;
+  color: #101b2b;
+  transform: translateY(-2px);
+}
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #c8755b;
+  background: transparent;
+  color: #f6f1e8;
+  font-size: 22px;
+  cursor: pointer;
+}
+.mobile-menu {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .navbar {
+    padding: 13px 4%;
+    gap: 16px;
+  }
+  .navbar-links {
+    gap: 13px;
+  }
+  .navbar-links a {
+    font-size: 10px;
+  }
+  .navbar-cta {
+    padding: 0 11px;
+    font-size: 9px;
+  }
+}
+@media (max-width: 850px) {
+  .navbar {
+    min-height: 72px;
+    padding: 12px 6%;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  .navbar-links,
+  .navbar > .navbar-cta {
+    display: none;
+  }
+  .mobile-menu {
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 14px 6% 22px;
+    background: #0d1726;
+    border-bottom: 1px solid #ffffff20;
+    box-shadow: 0 15px 25px #0004;
+  }
+  .mobile-menu a {
+    display: block;
+    padding: 12px 10px;
+    color: #e8eaf0;
+    text-decoration: none;
+    font-size: 13px;
+    transition:
+      background 0.2s ease,
+      color 0.2s ease,
+      padding 0.2s ease;
+  }
+  .mobile-menu a:hover,
+  .mobile-menu a:focus-visible {
+    padding-left: 16px;
+    background: #ffffff0b;
+    color: #d18a70;
+  }
+  .mobile-menu .navbar-cta-mobile {
+    margin-top: 8px;
+    border: 1px solid #c8755b;
+    color: #f6f1e8;
+  }
+  .mobile-menu .navbar-cta-mobile:hover {
+    background: #c8755b;
+    color: #101b2b;
+  }
+}

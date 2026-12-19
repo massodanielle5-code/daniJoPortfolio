@@ -25,8 +25,20 @@ function Navbar() {
 
   return (
     <nav ref={navbarRef} className="navbar">
-      <a className="navbar-brand" href="/" aria-label="Retour à Masda Creative Studio" style={{ textDecoration: "none" }}>
-        <span className="brand-name">MASDA <small style={{ display: "block", fontSize: "9px", letterSpacing: "2px" }}>CREATIVE STUDIO</small></span>
+      <a
+        className="navbar-brand"
+        href="/"
+        aria-label="Retour à Masda Creative Studio"
+        style={{ textDecoration: "none" }}
+      >
+        <span className="brand-name">
+          MASDA{" "}
+          <small
+            style={{ display: "block", fontSize: "9px", letterSpacing: "2px" }}
+          >
+            CREATIVE STUDIO
+          </small>
+        </span>
       </a>
 
       <button
@@ -40,7 +52,9 @@ function Navbar() {
       </button>
       {isMenuOpen && (
         <div className={`mobile-menu ${isMenuOpen ? "open" : ""}`}>
-          <a href="/" onClick={closeMenu}>Accueil studio</a>
+          <a href="/" onClick={closeMenu}>
+            Accueil studio
+          </a>
           <a href="#about" onClick={closeMenu}>
             À propos
           </a>

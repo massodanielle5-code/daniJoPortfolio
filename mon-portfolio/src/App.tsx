@@ -326,7 +326,7 @@ function StudioHome() {
           <div className="masda-hero-art">
             <img
               className="hero-animation"
-              src="/portfolio-showcase/masda-hero-animation.mp4"
+              src="/portfolio-showcase/masda-hero-animation.gif"
               alt="Animation de présentation de Masda Creative Studio"
               fetchPriority="high"
             />

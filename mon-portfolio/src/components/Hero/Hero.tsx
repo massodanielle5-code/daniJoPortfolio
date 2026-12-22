@@ -11,7 +11,7 @@ function Hero() {
 
         <img
           className="hero-animation"
-          src="/portfolio-showcase/masda-fintech-hero.gif"
+          src="/portfolio-showcase/masda-fintech-hero.mp4"
           alt="Animation du logo Masso Danielle Fintech avec un ordinateur et un univers numérique."
           width="960"
           height="316"

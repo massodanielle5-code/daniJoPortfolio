@@ -57,7 +57,7 @@ function StudioHome() {
           alt: "Gamme de soins Natura, identité et packaging",
         },
         {
-          src: "/portfolio-showcase/kamea-coffee.webp",
+          src: "/portfolio-showcase/kamea-coffee.png",
           alt: "Packaging de café artisanal Kaméa",
         },
       ],
@@ -72,7 +72,7 @@ function StudioHome() {
           alt: "Banderole qui annonce une élébration de vie",
         },
         {
-          src: "/portfolio-showcase/coincafe.webp",
+          src: "/portfolio-showcase/coincafe.png",
           alt: "Flyer de présentation pour un coin café",
         },
         {
@@ -108,7 +108,7 @@ function StudioHome() {
           alt: "Maquette de site web pour une marque de cosmétiques",
         },
         {
-          src: "/portfolio-showcase/appta-website.webp",
+          src: "/portfolio-showcase/appta-website.png",
           alt: "Site web de présentation de l'association APPTA",
         },
         {
@@ -122,7 +122,7 @@ function StudioHome() {
       caption: "Des outils pour structurer et simplifier les opérations",
       images: [
         {
-          src: "/portfolio-showcase/odoo-management.webp",
+          src: "/portfolio-showcase/odoo-management.png",
           alt: "Interface de gestion d'entreprise Odoo",
         },
         {
@@ -326,7 +326,7 @@ function StudioHome() {
           <div className="masda-hero-art">
             <img
               className="hero-animation"
-              src="/portfolio-showcase/masda-hero-animation.gif"
+              src="/portfolio-showcase/masda-hero-animation.mp4"
               alt="Animation de présentation de Masda Creative Studio"
               fetchPriority="high"
             />

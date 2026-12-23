@@ -192,12 +192,12 @@ function StudioHome() {
       title: "Design & communication visuelle",
       icon: "✳",
       items: [
-        ["Conception d’étiquette personnalisée", "8 000 FCFA"],
-        ["Conception de Flyers affiches & banderoles", "8 000 FCFA"],
-        ["Conception de cartes de visite professionnelles", "8 000 FCFA"],
-        ["Création de visuel pour publication Facebook", "8 000 FCFA"],
-        ["Conception de logo professionnel", "à partir de 30 000 FCFA"],
-        ["Conception graphique de cachet professionnel", "10 000 FCFA"],
+        ["Conception d’étiquette personnalisée", "5 000 FCFA"],
+        ["Conception de Flyers affiches & banderoles", "5 000 FCFA"],
+        ["Conception de cartes de visite professionnelles", "5 000 FCFA"],
+        ["Création de visuel pour publication Facebook", "5 000 FCFA"],
+        ["Conception de logo professionnel", "10 000 FCFA"],
+        ["Conception graphique de cachet professionnel", "5 000 FCFA"],
         ["Modifications / retouches de visuels", "2 500 FCFA / modification"],
       ],
     },
@@ -224,9 +224,9 @@ function StudioHome() {
       title: "Documents professionnels",
       icon: "▤",
       items: [
-        ["Réalisation de CV professionnel", "10 000 FCFA"],
-        ["Rédaction et mise en page de lettre de motivation", "7 500 FCFA"],
-        ["Pack Candidat (CV + lettre de motivation)", "15 000 FCFA"],
+        ["Réalisation de CV professionnel", "5 000 FCFA"],
+        ["Rédaction et mise en page de lettre de motivation", "5 000 FCFA"],
+        ["Pack Candidat (CV + lettre de motivation)", "8 500 FCFA"],
       ],
     },
     {
@@ -235,7 +235,7 @@ function StudioHome() {
       items: [
         [
           "Digitalisation d’entreprise (selon les besoins)",
-          "À partir de 200 000 FCFA",
+          "À partir de 50 000 FCFA",
         ],
       ],
     },

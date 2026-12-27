@@ -483,22 +483,25 @@ function StudioHome() {
               illustrer les prestations du studio.
             </p>
           </div>
-          <div className="selected-works">
-            <div className="selected-works-heading">
-              <p className="masda-eyebrow">NOTRE APPROCHE</p>
+            <div className="web-portfolio-cta">
+            <div className="web-portfolio-copy">
+              <div className="showcase-topline2">
+              <span>PORTFPLIO DÉVELOPPEMENT WEB &amp; DIGITALISATION</span>
+              </div>
               <h3>
-                Des créations pensées pour{" "}
-                <em>faire rayonner votre activité.</em>
+                Développement web &amp; digitalisation
               </h3>
+              <p>
+                Quelques projets web et solutions de digitalisation. 
+                Parcours professionnel,
+                académique et certifications.
+              </p>
             </div>
-
-            <p className="selected-works-note">
-              Chaque réalisation est conçue en fonction de votre identité, de
-              votre public et de l'objectif à atteindre. Les visuels présentés
-              sont des concepts de démonstration créés pour illustrer les
-              domaines d'intervention du studio.
-            </p>
+            <a className="masda-button dark" href="/portfolio">
+              Découvrir <span>↗</span>
+            </a>
           </div>
+
         </section>
 
         {selectedImage && (
@@ -526,7 +529,27 @@ function StudioHome() {
           </div>
         )}
 
-        <section className="masda-section pricing-section" id="tarifs">
+          <section className="masda-process">
+
+            <div className="masda-section-head">
+            <div>
+              <p className="masda-eyebrow">NOTRE APPROCHE</p>
+              <h2>
+                Des créations pensées pour
+                <br />
+                <em>faire rayonner votre activité.</em>
+              </h2>
+            </div>
+            <p>
+              Chaque réalisation est conçue en fonction de votre identité, de
+              votre public et de l'objectif à atteindre. Les visuels présentés
+              sont des concepts de démonstration créés pour illustrer les
+              domaines d'intervention du studio.
+            </p>
+          </div>
+        </section>
+
+              <section className="masda-section pricing-section" id="tarifs">
           <div className="masda-section-head">
             <div>
               <p className="masda-eyebrow">TARIFS INDICATIFS</p>

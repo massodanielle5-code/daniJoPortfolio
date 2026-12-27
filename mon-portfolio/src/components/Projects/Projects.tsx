@@ -229,7 +229,7 @@ const projects: Project[] = [
   ================================================== */
 
   {
-    number: "04",
+    number: "03",
 
     category: "PLATEFORME WEB & STUDIO CRÉATIF DIGITAL",
 
@@ -322,11 +322,93 @@ const projects: Project[] = [
   },
 
   /* ==================================================
-     PROJET 04 — ODOO
+     PROJET 04 — ÉCLATÉA
   ================================================== */
 
   {
-    number: "03",
+    number: "04",
+
+    category: "SITE E-COMMERCE — COSMÉTIQUES NATURELS",
+
+    title: "Éclatéa — Boutique de cosmétiques naturels",
+
+    description:
+      "Conception et développement d'une boutique en ligne de démonstration pour une marque de cosmétiques naturels. L'interface met en valeur les gammes de soins à travers une identité visuelle végétale, élégante et responsive.",
+
+    problem: {
+      title: "Présenter une marque de cosmétiques dans un univers cohérent",
+
+      paragraphs: [
+        "Une marque de cosmétiques naturels doit pouvoir présenter ses gammes de soins de manière attractive, tout en donnant aux visiteurs une expérience de navigation simple et agréable.",
+
+        "L'enjeu était de créer une interface qui associe photographie produit, identité visuelle et présentation claire des différentes catégories de soins.",
+      ],
+    },
+
+    solution: {
+      title: "Une boutique en ligne au design botanique",
+
+      description:
+        "Conception d'une interface e-commerce responsive inspirée de l'univers naturel de la marque Éclatéa : palette crème, brun et vert végétal, photographie immersive dans le Hero et présentation des univers de soins.",
+    },
+
+    features: [
+      "Page d'accueil avec bannière Hero immersive",
+      "Présentation des gammes visage, corps et cheveux",
+      "Catalogue de produits avec visuels",
+      "Filtrage des produits par catégorie",
+      "Ajout et suppression des articles dans le panier",
+      "Calcul automatique du montant du panier",
+      "Présentation de la marque et de ses engagements",
+      "Section newsletter de démonstration",
+    ],
+
+    userExperience: [
+      "Interface responsive pour ordinateur, tablette et mobile",
+      "Navigation claire entre les différentes sections",
+      "Identité visuelle botanique et cohérente",
+      "Photographies et visuels produits intégrés",
+      "Interactions du panier gérées côté interface",
+    ],
+
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "HTML5",
+      "CSS3",
+      "Responsive Design",
+    ],
+
+    deployment:
+      "Site de démonstration déployé sur Netlify. Le code source est également publié sur GitHub.",
+
+    security: [
+      "Gestion des interactions du panier côté interface",
+      "Affichage dynamique du nombre d'articles",
+      "Mise à jour du montant du panier selon les articles sélectionnés",
+      "Aucun paiement réel ni traitement de commande en ligne n'est activé dans cette version de démonstration",
+    ],
+
+    impact: {
+      title: "Une expérience e-commerce visuelle et responsive.",
+
+      paragraphs: [
+        "Ce projet illustre ma capacité à concevoir une interface de boutique en ligne en accord avec l'identité d'une marque, en combinant présentation visuelle, navigation par catégories et interactions côté client.",
+
+        "Éclatéa me permet également de mettre en pratique React, TypeScript et le responsive design dans un projet concret de conception web.",
+      ],
+    },
+
+    applicationUrl: "https://eclatea-cosmetics.netlify.app",
+  },
+
+  /* ==================================================
+     PROJET 05 — ODOO
+  ================================================== */
+
+  {
+    number: "05",
 
     category: "ERP & TRANSFORMATION DIGITALE",
 
@@ -412,6 +494,7 @@ const projects: Project[] = [
       ],
     },
   },
+
 ];
 
 function Projects() {
